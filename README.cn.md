@@ -14,13 +14,13 @@ x install jLink
 
 ## 代码洞察
 
-合计: **91,094** 行代码（覆盖前 5 种语言、共 **499** 个文件）。
+合计: **100,583** 行代码（覆盖前 5 种语言、共 **508** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 88,894 | 2,763 | 5,118 | 487 |
+| Go | 98,376 | 2,989 | 5,752 | 496 |
 | Json | 1,565 | 0 | 0 | 9 |
-| Bash | 283 | 0 | 4 | 1 |
+| Bash | 290 | 0 | 4 | 1 |
 | Sh | 113 | 8 | 3 | 1 |
 | Python | 108 | 6 | 1 | 1 |
 
@@ -31,43 +31,43 @@ x install jLink
 
 ## 发布
 
-- **最新版本**: `v1.8.0` (2026-12-06)
-- **最近提交**: 2026-12-06
+- **最新版本**: `v1.9.1` (2026-12-09)
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 135 · **Fork**: 19 · **开放 issue**: 50 · **贡献者**: 9
+- **Star**: 134 · **Fork**: 20 · **开放 issue**: 50 · **贡献者**: 9
 
 ## 累计统计
 
-- **发布数**: 16 · **已合并 PR**: 15 · **开放 PR**: 0 · **已关闭 issue**: 48 · **开放 issue**: 2 · **提交数**: 146
+- **发布数**: 18 · **已合并 PR**: 17 · **开放 PR**: 2 · **已关闭 issue**: 48 · **开放 issue**: 2 · **提交数**: 166
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 9 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-09 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-11 | 14 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-13 | 14 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-18 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-09 | 5 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-10 | 11 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-10 | 15 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-12 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-14 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-19 | 18 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [jabridge_1.8.0_linux_amd64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_linux_amd64.tar.gz) | 4.7 MiB | `native/linux/x64` |
-| [jabridge_1.8.0_linux_amd64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_linux_amd64.tar.gz.sha256) | 100 B | `native/linux/x64` |
-| [jabridge_1.8.0_linux_amd64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_linux_amd64.tar.gz.sig) | 88 B | `native/linux/x64` |
-| [jabridge_1.8.0_linux_arm64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_linux_arm64.tar.gz) | 4.2 MiB | `native/linux/arm64` |
-| [jabridge_1.8.0_linux_arm64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_linux_arm64.tar.gz.sha256) | 100 B | `native/linux/arm64` |
-| [jabridge_1.8.0_linux_arm64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_linux_arm64.tar.gz.sig) | 88 B | `native/linux/arm64` |
-| [jabridge_1.8.0_source.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_source.tar.gz) | 980.3 KiB | `native/unknown` |
-| [jabridge_1.8.0_source.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_source.tar.gz.sha256) | 95 B | `other` |
-| [jabridge_1.8.0_source.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/jabridge_1.8.0_source.tar.gz.sig) | 88 B | `other` |
-| [SHA256SUMS](https://github.com/Watchdog0x/jLink/releases/download/v1.8.0/SHA256SUMS) | 295 B | `other` |
+| [jabridge_1.9.1_linux_amd64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_linux_amd64.tar.gz) | 4.8 MiB | `native/linux/x64` |
+| [jabridge_1.9.1_linux_amd64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_linux_amd64.tar.gz.sha256) | 100 B | `native/linux/x64` |
+| [jabridge_1.9.1_linux_amd64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_linux_amd64.tar.gz.sig) | 88 B | `native/linux/x64` |
+| [jabridge_1.9.1_linux_arm64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_linux_arm64.tar.gz) | 4.3 MiB | `native/linux/arm64` |
+| [jabridge_1.9.1_linux_arm64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_linux_arm64.tar.gz.sha256) | 100 B | `native/linux/arm64` |
+| [jabridge_1.9.1_linux_arm64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_linux_arm64.tar.gz.sig) | 88 B | `native/linux/arm64` |
+| [jabridge_1.9.1_source.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_source.tar.gz) | 1.0 MiB | `native/unknown` |
+| [jabridge_1.9.1_source.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_source.tar.gz.sha256) | 95 B | `other` |
+| [jabridge_1.9.1_source.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/jabridge_1.9.1_source.tar.gz.sig) | 88 B | `other` |
+| [SHA256SUMS](https://github.com/Watchdog0x/jLink/releases/download/v1.9.1/SHA256SUMS) | 295 B | `other` |
 
 ## 改进这些数据
 
@@ -78,4 +78,4 @@ jLink 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T09:59:52Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T09:58:28Z._
