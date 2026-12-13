@@ -47,12 +47,12 @@ Total: **109,717** lines of code across **528** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 16 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-13 | 20 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-15 | 21 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-17 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-22 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-13 | 8 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-14 | 16 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-14 | 20 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-16 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-18 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-23 | 22 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for jLink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T13:51:28Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T11:54:48Z._
