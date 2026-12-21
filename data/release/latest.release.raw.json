@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5114050,
       "digest": "sha256:92e5689b65743351531a12e06059b26e0aefe1036ac6fbc4980cc04c0fda17a2",
-      "download_count": 69,
+      "download_count": 80,
       "created_at": "2026-12-16T16:25:30Z",
       "updated_at": "2026-12-16T16:25:31Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.11.0/jabridge_1.11.0_linux_amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:590f178c5164bb6761592138a6f7291b1fa7b4f0ded55b1973f5f947e9182c40",
-      "download_count": 38,
+      "download_count": 45,
       "created_at": "2026-12-16T16:25:30Z",
       "updated_at": "2026-12-16T16:25:30Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.11.0/jabridge_1.11.0_linux_amd64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:4cab4894750d015bb10f79e221221c9304d1c1843499b1f7818e6dd04d070b4e",
-      "download_count": 35,
+      "download_count": 41,
       "created_at": "2026-12-16T16:25:30Z",
       "updated_at": "2026-12-16T16:25:30Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.11.0/jabridge_1.11.0_linux_amd64.tar.gz.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4611712,
       "digest": "sha256:f739adb07a99fbf4d85b94b05767648ad88e96c3a95e1832c9bd4d5c8928db98",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T16:25:30Z",
       "updated_at": "2026-12-16T16:25:31Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.11.0/jabridge_1.11.0_linux_arm64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 298,
       "digest": "sha256:2fcc0c6aaf089422c59c691e6927b781afd2f5cc34c6b5f3cea0d021ae344802",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-16T16:25:31Z",
       "updated_at": "2026-12-16T16:25:32Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.11.0/SHA256SUMS"
