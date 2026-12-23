@@ -14,11 +14,11 @@ x install jLink
 
 ## Code insight
 
-Total: **116,245** lines of code across **531** files in the top 5 languages.
+Total: **117,522** lines of code across **533** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 113,974 | 3,850 | 6,891 | 519 |
+| Go | 115,251 | 3,867 | 6,973 | 521 |
 | Json | 1,565 | 0 | 0 | 9 |
 | Bash | 354 | 0 | 4 | 1 |
 | Sh | 113 | 8 | 3 | 1 |
@@ -37,22 +37,22 @@ Total: **116,245** lines of code across **531** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 136 · **Forks**: 22 · **Open issues**: 53 · **Contributors**: 11
+- **Stars**: 137 · **Forks**: 22 · **Open issues**: 53 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 45 · **Open PRs**: 0 · **Closed issues**: 51 · **Open issues**: 2 · **Commits**: 252
+- **Releases**: 27 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 52 · **Open issues**: 1 · **Commits**: 254
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-23 | 19 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-23 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-25 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-27 | 25 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-01 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-23 | 12 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-24 | 18 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-24 | 21 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-26 | 25 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-28 | 25 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-02 | 26 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for jLink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T05:43:40Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T04:57:12Z._
