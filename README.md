@@ -14,11 +14,11 @@ x install jLink
 
 ## Code insight
 
-Total: **117,522** lines of code across **533** files in the top 5 languages.
+Total: **118,647** lines of code across **535** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 115,251 | 3,867 | 6,973 | 521 |
+| Go | 116,376 | 3,896 | 7,039 | 523 |
 | Json | 1,565 | 0 | 0 | 9 |
 | Bash | 354 | 0 | 4 | 1 |
 | Sh | 113 | 8 | 3 | 1 |
@@ -31,43 +31,43 @@ Total: **117,522** lines of code across **533** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.12.0` (2026-12-22)
-- **Last commit**: 2026-12-22
+- **Latest**: `v1.13.0` (2026-12-27)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 137 · **Forks**: 22 · **Open issues**: 53 · **Contributors**: 11
+- **Stars**: 138 · **Forks**: 22 · **Open issues**: 54 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 52 · **Open issues**: 1 · **Commits**: 254
+- **Releases**: 29 · **Merged PRs**: 52 · **Open PRs**: 0 · **Closed issues**: 54 · **Open issues**: 0 · **Commits**: 267
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 12 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 17 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 21 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 25 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-01 | 25 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-06 | 26 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-29 | 14 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 19 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 23 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 27 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-03 | 27 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-08 | 28 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jabridge_1.12.0_linux_amd64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_linux_amd64.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [jabridge_1.12.0_linux_amd64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_linux_amd64.tar.gz.sha256) | 101 B | `native/linux/x64` |
-| [jabridge_1.12.0_linux_amd64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_linux_amd64.tar.gz.sig) | 88 B | `native/linux/x64` |
-| [jabridge_1.12.0_linux_arm64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_linux_arm64.tar.gz) | 4.4 MiB | `native/linux/arm64` |
-| [jabridge_1.12.0_linux_arm64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_linux_arm64.tar.gz.sha256) | 101 B | `native/linux/arm64` |
-| [jabridge_1.12.0_linux_arm64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_linux_arm64.tar.gz.sig) | 88 B | `native/linux/arm64` |
-| [jabridge_1.12.0_source.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_source.tar.gz) | 1.2 MiB | `native/unknown` |
-| [jabridge_1.12.0_source.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_source.tar.gz.sha256) | 96 B | `other` |
-| [jabridge_1.12.0_source.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/jabridge_1.12.0_source.tar.gz.sig) | 88 B | `other` |
-| [SHA256SUMS](https://github.com/Watchdog0x/jLink/releases/download/v1.12.0/SHA256SUMS) | 298 B | `other` |
+| [jabridge_1.13.0_linux_amd64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_linux_amd64.tar.gz) | 4.9 MiB | `native/linux/x64` |
+| [jabridge_1.13.0_linux_amd64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_linux_amd64.tar.gz.sha256) | 101 B | `native/linux/x64` |
+| [jabridge_1.13.0_linux_amd64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_linux_amd64.tar.gz.sig) | 88 B | `native/linux/x64` |
+| [jabridge_1.13.0_linux_arm64.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_linux_arm64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
+| [jabridge_1.13.0_linux_arm64.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_linux_arm64.tar.gz.sha256) | 101 B | `native/linux/arm64` |
+| [jabridge_1.13.0_linux_arm64.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_linux_arm64.tar.gz.sig) | 88 B | `native/linux/arm64` |
+| [jabridge_1.13.0_source.tar.gz](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_source.tar.gz) | 1.2 MiB | `native/unknown` |
+| [jabridge_1.13.0_source.tar.gz.sha256](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_source.tar.gz.sha256) | 96 B | `other` |
+| [jabridge_1.13.0_source.tar.gz.sig](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/jabridge_1.13.0_source.tar.gz.sig) | 88 B | `other` |
+| [SHA256SUMS](https://github.com/Watchdog0x/jLink/releases/download/v1.13.0/SHA256SUMS) | 298 B | `other` |
 
 ## Improve this data
 
@@ -78,4 +78,4 @@ Install metadata for jLink lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T04:34:32Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:04:50Z._
