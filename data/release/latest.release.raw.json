@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5182467,
       "digest": "sha256:9a21da9ffe574cf212f64e967a87dbb9d5bd2f95fa96940022f889fe798cf0ed",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-27T12:36:57Z",
       "updated_at": "2026-12-27T12:36:59Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.13.0/jabridge_1.13.0_linux_amd64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 101,
       "digest": "sha256:948188f111bd0ba27f79f323dd5bb097aa6c225af98c7fbd8ca70234868b6ba0",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-12-27T12:36:57Z",
       "updated_at": "2026-12-27T12:36:57Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.13.0/jabridge_1.13.0_linux_amd64.tar.gz.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 88,
       "digest": "sha256:433d8559d1cc67010fdd1841d4b470d01795e006ba048a01021cae4f406aad68",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-12-27T12:36:57Z",
       "updated_at": "2026-12-27T12:36:57Z",
       "browser_download_url": "https://github.com/Watchdog0x/jabridge/releases/download/v1.13.0/jabridge_1.13.0_linux_amd64.tar.gz.sig"
